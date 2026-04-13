@@ -1,0 +1,1 @@
+const e={pending:"في الانتظار",confirmed:"تم التأكيد",preparing:"قيد التحضير",ready:"جاهز",out_for_delivery:"في الطريق",delivered:"تم التوصيل",cancelled:"ملغي"},r=["مفروم ناعم","مفروم خشن","شرائح رقيقة","شرائح سميكة","مكعبات","قطع كبيرة","كامل"];export{r as C,e as O};
